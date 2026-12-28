@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+.env.*
+
+# Backups & local machine configs
+*.bak
+models.json
+
+# Jupyter / Colab artifacts
+.ipynb_checkpoints/
+*_output.ipynb
+
+# LM Studio & daemon logs
+*.log
+lmstudio-logs/
+server-logs/
+logs/
+
+# Python / OS noise
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
